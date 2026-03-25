@@ -1,0 +1,46 @@
+# EDF файлы (большие данные ЭЭГ)
+*.edf
+*.EDF
+
+# Папки с данными
+eegkoma/eeg_data/
+Records/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+
+# Большие файлы моделей (если будут)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
